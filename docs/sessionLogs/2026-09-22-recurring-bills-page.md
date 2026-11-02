@@ -47,6 +47,9 @@ sortable bills table.
 - **Decision:** "Total Upcoming" in the Summary includes due-soon bills (4 /
   $194.98), matching the frame; the Overview card keeps its existing
   three-bucket split (only the numbers changed).
+- **Decision:** Rebase onto current `main` and drop the `jira-fin-board` commit
+  that was already upstream in #11 — **Tradeoff:** This PR no longer carries
+  that skill change, so the diff stays Recurring Bills only.
 
 ## Build: self-hosted font
 
