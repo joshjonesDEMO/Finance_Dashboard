@@ -27,6 +27,7 @@ Overview Recurring Bills showed Due Soon as a bill count in the large value slot
 
 - **Decision:** Mirror Paid / Upcoming exactly (abs sum, negative currency string, shared classes) — **Tradeoff:** Due Soon loses its previous distinct large typography (`text-preset-1` / grey), which was inconsistent with the other rows anyway.
 - **Decision:** Keep the subtitle count (`N bills`) unchanged — **Tradeoff:** Count remains available without competing with the monetary total.
+- **Decision:** Rebase onto current `main` and drop the `jira-fin-board` commit that was already upstream in #11 — **Tradeoff:** This PR no longer carries that skill change, so the diff stays Due Soon only.
 
 ## Follow-ups / known gaps
 
